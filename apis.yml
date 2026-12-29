@@ -1,0 +1,30 @@
+aid: glp1dossier-com
+name: GLP-1 Dossier
+description: 'GLP-1 Dossier is a company surfaced via the API Evangelist harvest backlog (source: new-submission)
+  and added to the network as a stub for full-pipeline profiling.'
+url: https://artifacts.apis.io/glp1dossier-com/apis.yml
+x-type: company
+x-source: harvest:new-submission
+x-tier: stub
+x-tier-reason: harvest
+specificationVersion: '0.20'
+created: '2026-12-28'
+modified: '2026-12-28'
+tags:
+- Company
+apis: []
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+- FN: APIs.json
+  email: info@apis.io
+common:
+- type: Website
+  url: https://glp1dossier.com/
+- type: Documentation
+  url: https://glp1dossier.com/data
+x-submission-notes: OWNER SUBMISSION. Dated record of US GLP-1 telehealth prices, CC BY 4.0. MCP https://glp1dossier.com/api/mcp
+  (no key, four tools per the owner); llms.txt https://glp1dossier.com/llms.txt; CSV https://glp1dossier.com/data/prices.csv
+  and price-history.csv; JSON https://glp1dossier.com/price-changes.json. NOT the same company as glp1prices.
+x-submission-probe: 'probed 2026-12-28: site and data page 200; MCP initialize 200; price-changes.json
+  200'
